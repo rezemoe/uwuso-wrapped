@@ -1,0 +1,10 @@
+:root {
+  --display: 'Rubik', 'Zen Maru Gothic', system-ui, sans-serif;
+  --body: 'Rubik', 'Zen Maru Gothic', system-ui, sans-serif;
+  --jp: 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+}
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; }
+body { font-family: var(--body); font-weight: 700; overflow: hidden; -webkit-font-smoothing: antialiased; }
+button, select { font: inherit; color: inherit; }

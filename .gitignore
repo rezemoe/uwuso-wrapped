@@ -1,0 +1,8 @@
+node_modules
+.nuxt
+.output
+.data
+dist
+.env
+# private data: user stats and hashed access keys
+server/data/*.json
