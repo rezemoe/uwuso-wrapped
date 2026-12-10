@@ -1,0 +1,21 @@
+services:
+  wrapped:
+    build: .
+    image: uwu-wrapped
+    restart: unless-stopped
+    ports:
+      # host port is configurable: PORT=8080 docker compose up -d
+      - "${PORT:-3000}:3000"
+    environment:
+      # read from your shell or a .env file next to this one (see .env.example)
+      NUXT_PUBLIC_MIGRATION_URL: ${NUXT_PUBLIC_MIGRATION_URL:-}
+      NUXT_TRUST_PROXY: ${NUXT_TRUST_PROXY:-false}
+      NUXT_REVEAL_TWIN: ${NUXT_REVEAL_TWIN:-false}
+    # the app only needs to read its own files
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

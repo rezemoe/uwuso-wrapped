@@ -1,0 +1,14 @@
+node_modules
+.nuxt
+.output
+.git
+.gitignore
+.env
+.env.*
+dist
+# stray pre-Nuxt component
+src
+Dockerfile
+.dockerignore
+*.md
+# NOTE: server/data is deliberately NOT ignored: the build bundles it into the server
